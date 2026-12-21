@@ -11,6 +11,7 @@
 		02A1194B268D39A700A2AC99 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02A1194A268D39A700A2AC99 /* ContentView.swift */; };
 		02A1194D268D39AB00A2AC99 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 02A1194C268D39AB00A2AC99 /* Assets.xcassets */; };
 		02A1195F268D3FD600A2AC99 /* ViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02A1195E268D3FD600A2AC99 /* ViewModel.swift */; };
+		070CE18830D9BC8500D46A65 /* Orca in Frameworks */ = {isa = PBXBuildFile; productRef = 070CE18730D9BC8500D46A65 /* Orca */; };
 		1E001B682B76FFE700D8E72D /* AudioPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E001B672B76FFE700D8E72D /* AudioPlayer.swift */; };
 		5AB18BD530B8C8B700B3EE95 /* Orca in Frameworks */ = {isa = PBXBuildFile; productRef = 5AB18BD430B8C8B700B3EE95 /* Orca */; };
 		5AB18BF230B8D53A00B3EE95 /* orca_params_en_female.pv in Resources */ = {isa = PBXBuildFile; fileRef = 5AB18BEC30B8D50500B3EE95 /* orca_params_en_female.pv */; };
@@ -75,6 +76,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				5AB18C0330BA15FB00B3EE95 /* Orca in Frameworks */,
+				070CE18830D9BC8500D46A65 /* Orca in Frameworks */,
 				5ADBEF56308946F100B43CAB /* Orca in Frameworks */,
 				5AB18BD530B8C8B700B3EE95 /* Orca in Frameworks */,
 			);
@@ -157,6 +159,9 @@
 			dependencies = (
 			);
 			name = OrcaDemo;
+			packageProductDependencies = (
+				070CE18730D9BC8500D46A65 /* Orca */,
+			);
 			productName = OrcaDemo;
 			productReference = 02A11945268D39A700A2AC99 /* OrcaDemo.app */;
 			productType = "com.apple.product-type.application";
@@ -185,7 +190,7 @@
 			);
 			mainGroup = 02A1193C268D39A700A2AC99;
 			packageReferences = (
-				5AB18C0130BA15FB00B3EE95 /* XCRemoteSwiftPackageReference "orca" */,
+				070CE18630D9BC8500D46A65 /* XCLocalSwiftPackageReference "../../../../orca" */,
 			);
 			productRefGroup = 02A11946268D39A700A2AC99 /* Products */;
 			projectDirPath = "";
@@ -426,6 +431,13 @@
 		};
 /* End XCConfigurationList section */
 
+/* Begin XCLocalSwiftPackageReference section */
+		070CE18630D9BC8500D46A65 /* XCLocalSwiftPackageReference "../../../../orca" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../../../orca;
+		};
+/* End XCLocalSwiftPackageReference section */
+
 /* Begin XCRemoteSwiftPackageReference section */
 		5AB18C0130BA15FB00B3EE95 /* XCRemoteSwiftPackageReference "orca" */ = {
 			isa = XCRemoteSwiftPackageReference;
@@ -446,6 +458,10 @@
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
+		070CE18730D9BC8500D46A65 /* Orca */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Orca;
+		};
 		5AB18BD430B8C8B700B3EE95 /* Orca */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = Orca;

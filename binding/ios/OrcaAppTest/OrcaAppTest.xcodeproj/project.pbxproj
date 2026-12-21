@@ -3,10 +3,11 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 55;
+	objectVersion = 60;
 	objects = {
 
 /* Begin PBXBuildFile section */
+		070CE18530D9BC4D00D46A65 /* Orca in Frameworks */ = {isa = PBXBuildFile; productRef = 070CE18430D9BC4D00D46A65 /* Orca */; };
 		1E00644C27CEDF9B006FF6E9 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E00644B27CEDF9B006FF6E9 /* AppDelegate.swift */; };
 		1E00645027CEDF9B006FF6E9 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E00644F27CEDF9B006FF6E9 /* ViewController.swift */; };
 		1E00645327CEDF9B006FF6E9 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 1E00645127CEDF9B006FF6E9 /* Main.storyboard */; };
@@ -64,6 +65,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				5ADBEF593089475C00B43CAB /* Orca in Frameworks */,
+				070CE18530D9BC4D00D46A65 /* Orca in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -163,6 +165,9 @@
 			dependencies = (
 			);
 			name = OrcaAppTest;
+			packageProductDependencies = (
+				070CE18430D9BC4D00D46A65 /* Orca */,
+			);
 			productName = OrcaAppTest;
 			productReference = 1E00644827CEDF9B006FF6E9 /* OrcaAppTest.app */;
 			productType = "com.apple.product-type.application";
@@ -236,7 +241,7 @@
 			);
 			mainGroup = 1E00643F27CEDF9B006FF6E9;
 			packageReferences = (
-				5AB18C0430BA16AB00B3EE95 /* XCRemoteSwiftPackageReference "orca" */,
+				070CE18330D9BC4D00D46A65 /* XCLocalSwiftPackageReference "../../../../orca" */,
 			);
 			productRefGroup = 1E00644927CEDF9B006FF6E9 /* Products */;
 			projectDirPath = "";
@@ -648,6 +653,10 @@
 /* End XCConfigurationList section */
 
 /* Begin XCLocalSwiftPackageReference section */
+		070CE18330D9BC4D00D46A65 /* XCLocalSwiftPackageReference "../../../../orca" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../../../orca;
+		};
 		5A299829303671A6007E2BC9 /* XCLocalSwiftPackageReference "../../../../orca" */ = {
 			isa = XCLocalSwiftPackageReference;
 			relativePath = ../../../../orca;
@@ -655,14 +664,6 @@
 /* End XCLocalSwiftPackageReference section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		5AB18C0430BA16AB00B3EE95 /* XCRemoteSwiftPackageReference "orca" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/Picovoice/orca";
-			requirement = {
-				kind = exactVersion;
-				version = 3.2.0;
-			};
-		};
 		5ADBEF573089474E00B43CAB /* XCRemoteSwiftPackageReference "orca" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/Picovoice/orca";
@@ -674,6 +675,10 @@
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
+		070CE18430D9BC4D00D46A65 /* Orca */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Orca;
+		};
 		5A29982A303671C1007E2BC9 /* Orca */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = 5A299829303671A6007E2BC9 /* XCLocalSwiftPackageReference "../../../../orca" */;
