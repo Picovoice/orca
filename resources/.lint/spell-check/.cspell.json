@@ -52,7 +52,7 @@
     // wasm
     "**/lib/wasm/**/*.js",
 
-    "NOTICE",
-    "LICENSE"
+    "**/NOTICE",
+    "**/LICENSE"
   ]
 }
