@@ -306,7 +306,7 @@ def main() -> None:
             buffer_size_secs=buffer_size_secs,
             device_index=audio_device_index)
         speaker.start()
-    except RuntimeError or ValueError:
+    except (RuntimeError, ValueError):
         print(
             "\nWarning: Failed to initialize PvSpeaker. Orca will still generate PCM data, "
             "but it will not be played.\n")
