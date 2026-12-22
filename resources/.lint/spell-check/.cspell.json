@@ -50,6 +50,9 @@
     "**/orca_demo.xml",
 
     // wasm
-    "**/lib/wasm/**/*.js"
+    "**/lib/wasm/**/*.js",
+
+    "**/NOTICE",
+    "**/LICENSE"
   ]
 }

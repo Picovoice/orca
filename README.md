@@ -5,7 +5,6 @@
 [![Maven Central](https://img.shields.io/maven-central/v/ai.picovoice/orca-android?label=maven-central%20%5Bandroid%5D)](https://repo1.maven.org/maven2/ai/picovoice/orca-android/)
 [![npm](https://img.shields.io/npm/v/@picovoice/orca-node?label=npm%20%5Bnode%5D)](https://www.npmjs.com/package/@picovoice/orca-node)<!-- markdown-link-check-disable-line -->
 [![npm](https://img.shields.io/npm/v/@picovoice/orca-web?label=npm%20%5Bweb%5D)](https://www.npmjs.com/package/@picovoice/orca-web)<!-- markdown-link-check-disable-line -->
-[![CocoaPods](https://img.shields.io/cocoapods/v/Orca-iOS)](https://cocoapods.org/pods/Orca-iOS)<!-- markdown-link-check-disable-line -->
 [![PyPI](https://img.shields.io/pypi/v/pvorca)](https://pypi.org/project/pvorca/)
 [![Nuget](https://img.shields.io/nuget/v/Picovoice.Orca)](https://www.nuget.org/packages/Picovoice.Orca/)
 
@@ -792,6 +791,10 @@ Finally, when done release the resources using `orca.release()`.
 For more details, see the [Node.js SDK](./binding/nodejs/).
 
 ## Releases
+
+### v4.0.0 - December 21st, 2026
+
+- Bugfixes
 
 ### v3.2.0 - November 25th, 2026
 
